@@ -1,0 +1,32 @@
+seed: 42
+device: cuda
+output_dir: outputs/classification
+data:
+  metadata_csv: data/metadata/classification.csv
+  pat_embeddings: data/pat/classification_pat.pt
+  max_instances: 4096
+model:
+  input_dim: 512
+  hidden_dim: 512
+  attention_dim: 256
+  routing_dim: 512
+  fusion_dim: 512
+  reliability_hidden_dim: 256
+  num_classes: 2
+  tau: 0.05
+  dropout: 0.25
+loss:
+  lambda_m: 0.2
+  lambda_s: 0.2
+  lambda_comp: 0.1
+  lambda_ins: 1.0
+  lambda_cov: 0.1
+train:
+  folds: 5
+  batch_size: 8
+  num_workers: 4
+  epochs: 100
+  patience: 10
+  lr: 0.0001
+  min_lr: 0.000001
+  weight_decay: 0.00001

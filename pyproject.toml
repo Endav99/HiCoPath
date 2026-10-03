@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hicopath"
+version = "0.1.0"
+description = "Hierarchical pathological knowledge-guided complementary vision-language learning for WSI analysis"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2.0",
+  "torchvision>=0.17.0",
+  "transformers>=4.45.0",
+  "numpy>=1.26.0",
+  "pandas>=2.2.0",
+  "scikit-learn>=1.4.0",
+  "PyYAML>=6.0.1",
+  "Pillow>=10.2.0",
+  "opencv-python>=4.9.0",
+  "openslide-python>=1.3.1",
+  "openpyxl>=3.1.2",
+  "pytest>=8.0.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["hicopath*"]
